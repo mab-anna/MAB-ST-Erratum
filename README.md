@@ -1,4 +1,7 @@
 # MAB-ST-Erratum
+
+[Download the consolidated erratum (PDF, v4)](https://github.com/mab-anna/MAB-ST-Erratum/releases/download/v4/MAB-ST-Consolidated-Erratum-v4.pdf)
+
 Consolidated erratum and corrections for the MAB–ST Core Document.
 MAB–ST Corrections
 Erratum for the Core Document
